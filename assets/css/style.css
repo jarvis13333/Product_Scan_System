@@ -1,0 +1,672 @@
+/* =====================================================
+   Product Scan System – Pixel Art Style
+   8-bit · hard edges · no radius · no soft shadows · no gradients
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+:root {
+    --ink: #1a1c2c;
+    --paper: #fff1e8;
+    --card: #ffffff;
+    --muted: #8b8680;
+    --accent: #ff004d;
+    --accent-hot: #ff006e;
+    --yellow: #ffec27;
+    --blue: #29adff;
+    --green: #00e436;
+    --sky: #83769c;
+    --pixel-border: 4px solid var(--ink);
+    --pixel-shadow: 4px 4px 0 var(--ink);
+    --pixel-shadow-sm: 2px 2px 0 var(--ink);
+    --pixel-shadow-lg: 6px 6px 0 var(--ink);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    border-radius: 0 !important;
+}
+
+html {
+    image-rendering: pixelated;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: 'VT323', 'Courier New', monospace;
+    font-size: 1.25rem;
+    line-height: 1.35;
+    background-color: var(--ink);
+    color: var(--paper);
+}
+
+.main-content {
+    flex: 1;
+    padding-bottom: 2rem;
+}
+
+h1, h2, h3, h4, h5, h6,
+.display-5,
+.navbar-brand,
+.btn,
+.hero-section h1 {
+    font-family: 'Press Start 2P', monospace;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+    line-height: 1.5;
+}
+
+.text-white,
+.text-white-50,
+.hero-section h1,
+.hero-section .lead,
+.hero-section p,
+.container > .text-center h2,
+.container > .d-flex h2 {
+    color: var(--yellow) !important;
+}
+
+.hero-section .lead,
+.hero-section p,
+.text-white-50,
+.small.text-white-50,
+p.text-white-50 {
+    color: var(--paper) !important;
+    font-family: 'VT323', monospace;
+    text-transform: none;
+    letter-spacing: 0.02em;
+}
+
+/* ---------- Navbar ---------- */
+.glass-nav,
+.navbar {
+    background: var(--paper) !important;
+    border-bottom: var(--pixel-border) !important;
+    box-shadow: 0 4px 0 var(--ink) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.glass-nav .navbar-brand,
+.navbar-brand {
+    color: var(--ink) !important;
+    font-size: 0.7rem;
+}
+
+@media (min-width: 768px) {
+    .glass-nav .navbar-brand,
+    .navbar-brand {
+        font-size: 0.85rem;
+    }
+}
+
+.navbar-toggler {
+    border: 3px solid var(--ink) !important;
+    box-shadow: var(--pixel-shadow-sm);
+}
+
+.glass-nav .nav-link,
+.navbar-nav .nav-link {
+    color: var(--ink) !important;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.55rem;
+    text-transform: uppercase;
+    padding: 0.55rem 0.75rem !important;
+    margin: 0.15rem;
+    border: 3px solid transparent;
+    background: transparent;
+    transition: none !important;
+}
+
+.glass-nav .nav-link:hover,
+.glass-nav .nav-link.active,
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background: var(--yellow) !important;
+    color: var(--ink) !important;
+    border-color: var(--ink);
+    box-shadow: var(--pixel-shadow-sm);
+}
+
+/* ---------- Cards (replace glass) ---------- */
+.glass-card,
+.product-view-modal,
+.modal-content,
+.code-preview-card {
+    background: var(--card) !important;
+    border: var(--pixel-border) !important;
+    border-radius: 0 !important;
+    box-shadow: var(--pixel-shadow) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    color: var(--ink);
+    transition: none !important;
+}
+
+.glass-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--pixel-shadow-lg) !important;
+}
+
+.product-card:hover,
+.product-view-modal:hover {
+    transform: none;
+    box-shadow: var(--pixel-shadow) !important;
+}
+
+.glass-card h5,
+.glass-card .fw-semibold,
+.glass-card .fw-bold {
+    color: var(--ink);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+.glass-card .text-muted,
+.glass-card .text-secondary,
+.detail-label {
+    color: var(--muted) !important;
+    font-family: 'VT323', monospace;
+}
+
+.detail-value,
+.price-value {
+    color: var(--ink) !important;
+    font-family: 'VT323', monospace;
+}
+
+.price-value {
+    color: var(--accent) !important;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+/* ---------- Hero ---------- */
+.hero-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 0 !important;
+    background: var(--yellow);
+    color: var(--ink);
+    border: var(--pixel-border);
+    box-shadow: var(--pixel-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    animation: none;
+}
+
+.hero-section .display-5 {
+    font-size: 1.1rem;
+    color: var(--yellow) !important;
+    text-shadow: 3px 3px 0 var(--accent);
+}
+
+@media (min-width: 768px) {
+    .hero-section .display-5 {
+        font-size: 1.6rem;
+    }
+}
+
+.btn-scan,
+.btn-primary,
+.btn-outline-primary,
+.btn-outline-light,
+.btn-outline-secondary,
+.btn-outline-danger,
+.btn-outline-warning,
+.btn-danger {
+    font-family: 'Press Start 2P', monospace !important;
+    font-size: 0.55rem !important;
+    text-transform: uppercase !important;
+    border-radius: 0 !important;
+    border: var(--pixel-border) !important;
+    box-shadow: var(--pixel-shadow) !important;
+    transition: none !important;
+    letter-spacing: 0.04em;
+}
+
+.btn-scan,
+.btn-primary {
+    background: var(--accent) !important;
+    color: #fff !important;
+    padding: 0.85rem 1.4rem !important;
+}
+
+.btn-scan:hover,
+.btn-primary:hover,
+.btn-outline-primary:hover,
+.btn-outline-light:hover {
+    transform: translate(2px, 2px) !important;
+    box-shadow: var(--pixel-shadow-sm) !important;
+    background: var(--accent-hot) !important;
+    color: #fff !important;
+    border-color: var(--ink) !important;
+}
+
+.btn-scan:active,
+.btn-primary:active,
+.btn-outline-primary:active {
+    transform: translate(4px, 4px) !important;
+    box-shadow: none !important;
+}
+
+.btn-outline-primary,
+.btn-outline-light,
+.btn-outline-secondary {
+    background: var(--paper) !important;
+    color: var(--ink) !important;
+}
+
+.btn-outline-danger,
+.btn-danger {
+    background: #7e2553 !important;
+    color: #fff !important;
+}
+
+.btn-outline-danger:hover {
+    background: var(--accent) !important;
+    color: #fff !important;
+    transform: translate(2px, 2px) !important;
+    box-shadow: var(--pixel-shadow-sm) !important;
+}
+
+.btn-outline-warning {
+    background: var(--yellow) !important;
+    color: var(--ink) !important;
+}
+
+.btn-outline-warning.active {
+    background: #ffa300 !important;
+}
+
+/* ---------- Forms ---------- */
+.form-control,
+.form-select,
+.form-range,
+textarea.form-control {
+    background: var(--card) !important;
+    border: var(--pixel-border) !important;
+    border-radius: 0 !important;
+    color: var(--ink) !important;
+    font-family: 'VT323', monospace !important;
+    font-size: 1.25rem !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+
+.form-control::placeholder {
+    color: var(--muted) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    outline: none !important;
+    box-shadow: inset 0 0 0 3px var(--blue) !important;
+    border-color: var(--ink) !important;
+}
+
+.input-group .btn {
+    border-radius: 0 !important;
+}
+
+.input-group > .form-control {
+    border-right-width: 0 !important;
+}
+
+.input-group > .btn {
+    border-left-width: 4px !important;
+}
+
+.form-label {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.55rem;
+    text-transform: uppercase;
+    color: var(--ink);
+}
+
+.form-text,
+.sample-barcode,
+.btn-link {
+    font-family: 'VT323', monospace;
+    color: var(--blue) !important;
+    text-decoration: none !important;
+    transition: none !important;
+}
+
+.btn-link:hover,
+.sample-barcode:hover {
+    color: var(--accent) !important;
+    text-decoration: underline !important;
+}
+
+/* ---------- Tables ---------- */
+.table {
+    --bs-table-bg: transparent;
+    color: var(--ink);
+    font-family: 'VT323', monospace;
+    font-size: 1.15rem;
+    border: 3px solid var(--ink);
+}
+
+.table thead th {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.5rem;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--yellow);
+    border: 2px solid var(--ink) !important;
+    letter-spacing: 0.04em;
+}
+
+.table tbody td {
+    border: 2px solid var(--ink) !important;
+    background: var(--card);
+}
+
+.table tbody tr:hover td {
+    background: #fff7a8 !important;
+}
+
+code {
+    background: var(--yellow);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    padding: 0.1em 0.35em;
+    border-radius: 0 !important;
+    font-family: 'VT323', monospace;
+    font-size: 1.05em;
+}
+
+/* ---------- Badges / alerts ---------- */
+.badge,
+.stock-badge {
+    border-radius: 0 !important;
+    border: 2px solid var(--ink);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.45rem;
+    padding: 0.45em 0.6em;
+    box-shadow: var(--pixel-shadow-sm);
+}
+
+.bg-primary { background: var(--blue) !important; color: var(--ink) !important; }
+.bg-success { background: var(--green) !important; color: var(--ink) !important; }
+.bg-danger { background: var(--accent) !important; color: #fff !important; }
+.bg-warning { background: var(--yellow) !important; color: var(--ink) !important; }
+
+.alert {
+    border-radius: 0 !important;
+    border: var(--pixel-border) !important;
+    box-shadow: var(--pixel-shadow-sm);
+    font-family: 'VT323', monospace;
+    font-size: 1.15rem;
+}
+
+.alert-success { background: #a8e6a1; color: var(--ink); }
+.alert-danger { background: #ff9db0; color: var(--ink); }
+.alert-warning { background: #ffe08a; color: var(--ink); }
+.alert-info { background: #9ad1ff; color: var(--ink); }
+
+/* ---------- Product card ---------- */
+.product-image-wrap {
+    background: var(--paper);
+    border-right: 4px solid var(--ink);
+    min-height: 200px;
+}
+
+.product-placeholder {
+    width: 120px;
+    height: 120px;
+    background: var(--yellow);
+    color: var(--ink);
+    border: 3px solid var(--ink);
+    box-shadow: var(--pixel-shadow-sm);
+    border-radius: 0 !important;
+}
+
+.product-img {
+    max-height: 180px;
+    image-rendering: pixelated;
+    border: 3px solid var(--ink);
+}
+
+/* ---------- Scanner ---------- */
+.scan-viewport-full {
+    position: relative !important;
+    width: 100%;
+    height: min(62vh, 560px);
+    min-height: 280px;
+    overflow: hidden;
+    background: #000;
+    border: var(--pixel-border);
+    box-shadow: var(--pixel-shadow);
+    border-radius: 0 !important;
+}
+
+.scan-viewport-full.is-live {
+    border-color: var(--green);
+    box-shadow: 4px 4px 0 var(--green);
+}
+
+.scan-viewport-full.is-live::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--green);
+    animation: scan-line 1.2s steps(12) infinite;
+    pointer-events: none;
+    z-index: 3;
+}
+
+@keyframes scan-line {
+    0%   { top: 8%; }
+    100% { top: 90%; }
+}
+
+.scan-viewport-full video,
+.scan-viewport-full canvas {
+    position: absolute !important;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 0 !important;
+}
+
+.scanner-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--paper);
+    font-family: 'VT323', monospace;
+}
+
+.live-scan-hint {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.5rem;
+    color: var(--ink) !important;
+    background: var(--yellow);
+    border: 3px solid var(--ink);
+    box-shadow: var(--pixel-shadow-sm);
+    padding: 0.65rem 0.9rem;
+    text-align: center;
+    border-radius: 0 !important;
+    animation: none;
+}
+
+.live-scan-hint.is-scanning {
+    background: var(--green);
+    color: var(--ink) !important;
+}
+
+.scan-tips {
+    background: var(--paper);
+    border: 3px solid var(--ink);
+    box-shadow: var(--pixel-shadow-sm);
+    padding: 0.75rem 1rem;
+    color: var(--ink);
+    border-radius: 0 !important;
+}
+
+.scan-tips strong,
+.scan-tips .text-secondary {
+    color: var(--ink) !important;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.5rem;
+}
+
+.brightness-wrap .form-range {
+    accent-color: var(--accent);
+}
+
+.hid-wrap .form-control:focus {
+    box-shadow: inset 0 0 0 3px var(--blue) !important;
+}
+
+#scanText {
+    font-family: 'VT323', monospace;
+    resize: none;
+}
+
+/* ---------- About / tech badges ---------- */
+.tech-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 1rem 0.5rem;
+    background: var(--yellow);
+    border: 3px solid var(--ink);
+    box-shadow: var(--pixel-shadow-sm);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.45rem;
+    color: var(--ink);
+    text-transform: uppercase;
+    border-radius: 0 !important;
+    transition: none !important;
+}
+
+.tech-badge:hover {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.feature-list li {
+    color: var(--ink);
+    font-family: 'VT323', monospace;
+}
+
+/* ---------- Modal ---------- */
+.modal-backdrop {
+    background: #000;
+    opacity: 0.75 !important;
+}
+
+.product-view-modal .modal-header,
+.product-view-modal .modal-footer {
+    border: none !important;
+}
+
+.product-view-modal .modal-title {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.7rem;
+    color: var(--ink);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    background: #000 !important;
+    border-top: var(--pixel-border);
+    color: var(--paper);
+    backdrop-filter: none !important;
+}
+
+.site-footer .text-white-50,
+.site-footer p {
+    color: #c2c3c7 !important;
+    font-family: 'VT323', monospace;
+    font-size: 1.1rem;
+}
+
+/* ---------- Spinner / misc ---------- */
+.spinner-border {
+    border-radius: 0 !important;
+    border-width: 4px;
+    border-color: var(--yellow);
+    border-right-color: transparent;
+}
+
+.text-primary { color: var(--blue) !important; }
+.text-success { color: #008751 !important; }
+.text-danger { color: var(--accent) !important; }
+.text-warning { color: #ffa300 !important; }
+
+/* Kill leftover soft animations from older theme */
+.glass-card,
+.hero-section {
+    animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scan-viewport-full.is-live::after {
+        animation: none;
+    }
+    * {
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.5rem;
+    }
+
+    .hero-section .display-5 {
+        font-size: 0.95rem;
+    }
+
+    .scan-viewport-full {
+        height: min(50vh, 420px);
+    }
+
+    .glass-nav .nav-link {
+        font-size: 0.5rem;
+    }
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+    body * { visibility: hidden; }
+    #productViewModal,
+    #productViewModal * { visibility: visible; }
+    #productViewModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        display: block !important;
+        opacity: 1 !important;
+    }
+    #productViewModal .btn-close,
+    #productViewModal .modal-footer {
+        display: none !important;
+    }
+}
