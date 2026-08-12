@@ -75,6 +75,43 @@ A college assignment **barcode product lookup** system built with **PHP 8**, **M
 
 ---
 
+## 🎬 Project Walkthrough
+
+Click the preview image below to watch the full system walkthrough on Google Drive:
+
+<a href="https://drive.google.com/file/d/YOUR_VIDEO_FILE_ID/view?usp=drive_link" target="_blank">
+  <img src="https://github.com/user-attachments/assets/YOUR_THUMBNAIL_ID" alt="Watch Video Walkthrough" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+</a>
+
+> Replace `YOUR_VIDEO_FILE_ID` with your Drive video ID, and `YOUR_THUMBNAIL_ID` with the cover image URL (GitHub attachment or any public image link).
+
+---
+
+## 🖼️ Project Screenshots
+
+<table border="0">
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_1" alt="Home / Dashboard" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_2" alt="Barcode Scanner" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_3" alt="Products / History" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_4" alt="Product Card / View" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+    </td>
+  </tr>
+</table>
+
+> Replace each `YOUR_SCREENSHOT_n` with your uploaded image asset IDs (or local paths like `docs/screenshots/home.png` if you keep files in the repo).
+
+---
+
 ## 🎬 How It Works
 
 1. **Search** — enter a barcode on Home, or open **Scan**.
@@ -226,24 +263,6 @@ Charset: `utf8mb4` / `utf8mb4_unicode_ci`
 | `scanned_at` | Timestamp (indexed) |
 
 History listing **LEFT JOIN**s `products` so deleted catalog rows still show the barcode.
-
----
-
-## 🧪 Sample Barcodes (for testing)
-
-| Barcode | Product |
-| --- | --- |
-| `8901030865482` | Nescafe Classic Coffee 200g |
-| `8901262020154` | Maggi 2-Minute Noodles Masala |
-| `8901030699119` | Lux Soft Touch Soap 100g |
-| `8906007280123` | Amul Butter 500g |
-| `8901491101837` | Lays Classic Salted Chips 52g |
-| `8901030722138` | Dove Intense Repair Shampoo 340ml |
-| `8901262010018` | KitKat 4 Finger Chocolate |
-| `8901030654800` | Surf Excel Matic Front Load 2kg |
-| `8906006280065` | Britannia Good Day Butter Cookies |
-| `8901030743218` | Pepsi Soft Drink 750ml |
-| `342425252525` | Demo Product (Scanned) |
 
 ---
 
