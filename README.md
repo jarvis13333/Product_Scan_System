@@ -79,11 +79,11 @@ A college assignment **barcode product lookup** system built with **PHP 8**, **M
 
 Click the preview image below to watch the full system walkthrough on Google Drive:
 
-<a href="https://drive.google.com/file/d/YOUR_VIDEO_FILE_ID/view?usp=drive_link" target="_blank">
+<a href="https://drive.google.com/file/d/1vxFxS0N_MsaH_duxVfFdu7Zx4IV_r4tw/view?usp=drive_link" target="_blank">
   <img src="docs/screenshots/home.png" alt="Watch Video Walkthrough" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
 </a>
 
-> Replace `YOUR_VIDEO_FILE_ID` with your Google Drive video ID when ready. The cover image above uses the Home screenshot.
+
 
 ---
 
