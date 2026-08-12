@@ -308,8 +308,3 @@ Friendly messages for:
 - No file-upload pipeline on Products (image defaults to `placeholder.png`).
 - Intentionally **no** auth, sessions, or payment.
 
----
-
-## 📄 License
-
-Created for educational / college assignment purposes.
