@@ -80,10 +80,10 @@ A college assignment **barcode product lookup** system built with **PHP 8**, **M
 Click the preview image below to watch the full system walkthrough on Google Drive:
 
 <a href="https://drive.google.com/file/d/YOUR_VIDEO_FILE_ID/view?usp=drive_link" target="_blank">
-  <img src="https://github.com/user-attachments/assets/YOUR_THUMBNAIL_ID" alt="Watch Video Walkthrough" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+  <img src="docs/screenshots/home.png" alt="Watch Video Walkthrough" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
 </a>
 
-> Replace `YOUR_VIDEO_FILE_ID` with your Drive video ID, and `YOUR_THUMBNAIL_ID` with the cover image URL (GitHub attachment or any public image link).
+> Replace `YOUR_VIDEO_FILE_ID` with your Google Drive video ID when ready. The cover image above uses the Home screenshot.
 
 ---
 
@@ -92,23 +92,27 @@ Click the preview image below to watch the full system walkthrough on Google Dri
 <table border="0">
   <tr>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_1" alt="Home / Dashboard" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+      <img src="docs/screenshots/home.png" alt="Home / Dashboard" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_2" alt="Barcode Scanner" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+      <img src="docs/screenshots/scan.png" alt="Barcode Scanner" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_3" alt="Products / History" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+      <img src="docs/screenshots/products.png" alt="Products Catalog" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/YOUR_SCREENSHOT_4" alt="Product Card / View" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+      <img src="docs/screenshots/product-view.png" alt="Product Barcode View" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/history.png" alt="Scan History" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
-
-> Replace each `YOUR_SCREENSHOT_n` with your uploaded image asset IDs (or local paths like `docs/screenshots/home.png` if you keep files in the repo).
 
 ---
 
@@ -188,6 +192,8 @@ Product_Scan_System/
 ├── about.php                 # About + sample barcodes
 ├── database.sql              # Schema + seed products
 ├── README.md
+├── docs/
+│   └── screenshots/          # README UI screenshots
 ├── config/
 │   └── database.php          # MySQLi connection + helpers
 ├── scanner/
